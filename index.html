@@ -1,239 +1,102 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rakhi Tarafder · Certified Clinical Hypnotherapist</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
-  <link rel="stylesheet" href="index.css">
-</head>
-<body>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Subconscious Lab | Preview</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"><style>
+:root{--deep:#173f46;--mist:#eef3ef;--cream:#fbf8f1;--gold:#c9942e;--ink:#22343a;--line:#dde5df}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Inter',Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.7;font-size:17px}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;color:var(--deep);line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(40px,6vw,68px)}h2{font-size:clamp(32px,4vw,46px)}h3{font-size:25px}
+a{color:var(--deep)}img{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:90px 0}.tint{background:var(--mist)}.dark{background:var(--deep);color:#e6efec}.dark h2,.dark h3{color:#fff}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:12.5px;color:var(--gold);font-weight:600;margin-bottom:12px;display:block}
+.lead{font-size:19px;max-width:680px}.center{text-align:center}.center .lead{margin:0 auto}
+.btn{display:inline-block;background:var(--gold);color:#fff;padding:14px 30px;border-radius:40px;text-decoration:none;font-weight:600;border:0;cursor:pointer;font-size:16px;font-family:inherit}
+.btn:hover{background:#b0801f}.btn.line{background:transparent;border:1.5px solid currentColor;color:inherit}
+header.site{position:sticky;top:0;z-index:50;background:rgba(251,248,241,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:700;color:var(--deep)}
+.brand svg{width:34px;height:34px}
+nav.main a{margin-left:26px;text-decoration:none;font-size:15px;font-weight:500;color:var(--ink)}nav.main a:hover{color:var(--gold)}
+#navtoggle,.burger{display:none}
+.hero{padding:120px 0 110px;background:radial-gradient(circle at 80% 20%,#e3ece6 0,transparent 55%),var(--cream)}
+.hero .grid2{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.hero p{font-size:20px;max-width:560px}.hero .btns{margin-top:28px;display:flex;gap:14px;flex-wrap:wrap}
+.emblem{background:var(--deep);border-radius:50% 50% 24px 24px;aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;padding:36px}
+.emblem svg{width:100%;height:100%}
+.trust{background:var(--deep);color:#d6e3df;padding:20px 0;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+.trust .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.two{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
+.portrait{aspect-ratio:4/5;border-radius:200px 200px 20px 20px;background:linear-gradient(160deg,#cfdcd3,#a9bfb2);display:flex;align-items:center;justify-content:center;text-align:center;color:var(--deep);padding:20px;overflow:hidden}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px;margin-top:44px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px}
+.card .tag{color:var(--gold);font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+.card .price{font-family:'Cormorant Garamond',serif;font-size:32px;color:var(--deep);margin:6px 0}
+.card.feat{border:2px solid var(--gold);transform:translateY(-8px)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:30px;margin-top:44px}
+.step .n{font-family:'Cormorant Garamond',serif;font-size:56px;color:var(--gold);line-height:1}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.pills span{background:#fff;border:1px solid var(--line);border-radius:30px;padding:7px 16px;font-size:15px}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 24px;margin:12px 0}
+summary{cursor:pointer;font-weight:600;color:var(--deep);font-size:18px}details p{margin:12px 0 0}
+.prod .ph{aspect-ratio:1/1;background:linear-gradient(160deg,#e3ece6,#cbdad0);border-radius:12px;margin-bottom:16px;display:flex;align-items:center;justify-content:center;color:var(--deep);font-size:13px}
+form.sl{display:grid;gap:14px;max-width:560px;margin:30px auto 0;text-align:left}
+form.sl input,form.sl textarea{padding:14px 16px;border-radius:10px;border:1px solid #b7c8be;font:inherit;width:100%;background:#fff}
+.notice{background:#e5f1e8;border:1px solid #9cc4a8;color:#1d4a2c;padding:12px 16px;border-radius:10px;max-width:560px;margin:20px auto}
+footer.site{background:#10303a;color:#b9ccc8;padding:50px 0 30px;font-size:15px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}footer a{color:#e6efec}
+footer small{display:block;margin-top:30px;border-top:1px solid #29505b;padding-top:20px;color:#8fa9a6}
+.stories{background:var(--mist)}
+.feature{margin:44px auto;max-width:800px;text-align:center;font-family:'Cormorant Garamond',serif;font-size:clamp(26px,3.4vw,38px);line-height:1.3;color:var(--deep);border:0;padding:0}
+.feature cite{display:block;font-family:'Inter',sans-serif;font-style:normal;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-top:16px}
+.rvgrid{columns:3 300px;column-gap:24px}
+.rv{break-inside:avoid;margin:0 0 24px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px}
+.rv p{margin:0 0 12px;font-size:16px}.stars{color:var(--gold);letter-spacing:3px;font-size:18px}
+.topic{display:block;font-weight:600;color:var(--deep);margin:6px 0 14px;font-size:15px}
+.rv figcaption{border-top:1px solid var(--line);padding-top:12px;margin-top:14px;color:var(--deep)}.rv small{color:#6c7f80}
+@media(max-width:820px){
+.hero .grid2,.two,footer .cols{grid-template-columns:1fr}.emblem{max-width:320px;margin:0 auto}
+.burger{display:block;cursor:pointer;font-size:28px;color:var(--deep)}
+nav.main{display:none;position:absolute;top:74px;left:0;right:0;background:var(--cream);padding:14px 24px 22px;border-bottom:1px solid var(--line)}
+nav.main a{display:block;margin:0;padding:10px 0}#navtoggle:checked~nav.main{display:block}
+section{padding:64px 0}.card.feat{transform:none}}
+</style></head><body>
+<header class="site"><div class="wrap"><a class="brand" href="#top"><svg viewBox="0 0 100 100" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M12 72c12-8 24-8 38 0s26 8 38 0" stroke="#8fae9f" stroke-width="3" opacity=".55"/><path d="M12 84c12-8 24-8 38 0s26 8 38 0" stroke="#8fae9f" stroke-width="3" opacity=".3"/><path d="M50 66c0-14-18-16-18-30s14-16 18-26" stroke="#173f46" stroke-width="4.5"/><circle cx="50" cy="12" r="5.5" fill="#c9942e"/></svg>Subconscious Lab</a>
+<input type="checkbox" id="navtoggle"><label class="burger" for="navtoggle">&#9776;</label>
+<nav class="main"><a href="#about">About</a><a href="#who">Who We Are</a><a href="#services">Services</a><a href="#stories">Stories</a><a href="#faq">FAQ</a><a href="#store">Store</a><a href="#contact">Contact</a></nav></div></header>
+<main id="top">
+<section class="hero"><div class="wrap grid2"><div><span class="eyebrow">Hypnosis for lasting change</span><h1>Design your life by reprogramming your subconscious.</h1>
+<p>Life is a journey, and we get what we focus on. When life does not go the way we planned, the subconscious is often steering. Rakhi helps you reprogram it so it takes you where you want to go.</p>
+<div class="btns"><a class="btn" href="#contact">Book a free discovery call</a><a class="btn line" href="#stories">Read real stories</a></div></div>
+<div class="emblem"><svg viewBox="0 0 100 100" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M12 72c12-8 24-8 38 0s26 8 38 0" stroke="#8fae9f" stroke-width="3" opacity=".55"/><path d="M12 84c12-8 24-8 38 0s26 8 38 0" stroke="#8fae9f" stroke-width="3" opacity=".3"/><path d="M50 66c0-14-18-16-18-30s14-16 18-26" stroke="#ffffff" stroke-width="4.5"/><circle cx="50" cy="12" r="5.5" fill="#c9942e"/></svg></div></div></section>
+<div class="trust"><div class="wrap"><span>Free 15-min discovery call</span><span>Online sessions worldwide</span><span>Personalized to your goal</span><span>Audio support between sessions</span></div></div>
+<section id="about"><div class="wrap two"><div class="portrait"><span>[Upload Rakhi's photo]</span></div><div>
+<span class="eyebrow">About Rakhi</span><h2>I have been a deep thinker since childhood.</h2>
+<p>Life has tested me with real challenges and has taken me across several countries. Everywhere I went, I noticed that human beings share far more than divides us. The differences are superficial. Underneath, we carry the same hopes, fears and longing to belong.</p>
+<p>I also learned that the mind has immense power. When we learn to direct it, we change how our lives unfold, because <b>what we focus on is what grows</b>.</p>
+<p>That belief is why I created Subconscious Lab: to help you reprogram your subconscious mind and move toward the life you want.</p>
+<p><i>[Add certification details: Hypnosis Motivation Institute (HMI) and professional memberships.]</i></p></div></div></section>
+<section id="who" class="tint"><div class="wrap"><div class="center"><span class="eyebrow">Who we are</span><h2>What we do at Subconscious Lab</h2>
+<p class="lead">We use hypnosis to help you reprogram the patterns beneath your conscious mind, so your goals and your inner direction finally point the same way.</p></div>
+<div class="steps"><div class="step"><div class="n">01</div><h3>Discovery call</h3><p>We talk openly about what you want, what keeps getting in the way, and whether we are a good fit. No pressure.</p></div>
+<div class="step"><div class="n">02</div><h3>Reprogram</h3><p>In guided hypnosis, we uncover the old patterns and introduce new, chosen directions at the level where habits live.</p></div>
+<div class="step"><div class="n">03</div><h3>Reinforce</h3><p>You leave with audio and simple practices so the new direction grows stronger between sessions.</p></div></div></div></section>
+<section id="services"><div class="wrap"><div class="center"><span class="eyebrow">Services and packages</span><h2>Choose your starting point</h2><p class="lead">Sessions are online worldwide [and in person in (city)].</p></div>
+<div class="cards"><div class="card"><div class="tag">Start here</div><h3>Discovery Call</h3><div class="price">Free</div><p>15 minutes to share your goal and plan the path.</p><a class="btn line" href="#contact">Book</a></div>
+<div class="card"><div class="tag">One goal</div><h3>Single Session</h3><div class="price">[Price]</div><p>A focused session on one change, with a personalized audio recording.</p><a class="btn line" href="#contact">Book</a></div>
+<div class="card feat"><div class="tag">Most popular</div><h3>Reprogram Package</h3><div class="price">[Price]</div><p>Four sessions: uncover the pattern, set the new direction, reinforce it, and make it stick.</p><a class="btn" href="#contact">Book</a></div>
+<div class="card"><div class="tag">Deeper work</div><h3>Deep Transformation</h3><div class="price">[Price]</div><p>Eight sessions with check-ins and audio tools for bigger life changes.</p><a class="btn line" href="#contact">Book</a></div></div>
+<div class="center" style="margin-top:50px"><h3>Ways hypnosis can support you</h3><div class="pills" style="justify-content:center"><span>Confidence</span><span>Motivation</span><span>Focus & goals</span><span>Stress & relaxation</span><span>Habits & cravings</span><span>Fears</span><span>Procrastination</span><span>Public speaking</span><span>Sleep</span><span>Self-discovery</span><span>Feeling directionless</span></div></div></div></section>
+<section id="stories" class="stories"><div class="wrap"><div class="center"><span class="eyebrow">Real stories</span><h2>Lives changed, in their own words.</h2>
+<p class="lead">Experiences shared by Rakhi's clients. Individual experiences vary, and results are not guaranteed.</p></div>
+<blockquote class="feature">&ldquo;I am now confident enough to take my flight. She gave me hope and confidence.&rdquo;<cite>AaSri, claustrophobia and fear of flying</cite></blockquote>
+<div class="rvgrid"><figure class='rv'><div class='stars'>★★★★★</div><span class='topic'>Self-Confidence & Fear</span><p>I have been having hypnotherapy sessions with Rakhi, and I just wanted to express how grateful I am to have been paired with her. I didn't know if hypnotherapy was going to work on me, but I am so glad I came in with an open mind.</p><p>Rakhi is so knowledgeable and passionate about this field. She truly makes me feel at ease. I appreciate how she sets me up for success by informing me prior to starting what I can expect during each session. She genuinely cares, provides information and insight about myself that I maybe didn't realize.</p><p>We have been working on self confidence and overcoming my fears. I've had 4 sessions so far and already I feel the difference. I can honestly say that today I feel so much more confident than when we started, my smile is wider and genuine. I feel like I can overcome anything.</p><p>I am so excited to continue my journey with Rakhi. Thank you so much for providing this space of learning and healing.</p><figcaption><b>Narya</b><br><small>Four sessions in</small></figcaption></figure><figure class='rv'><div class='stars'>★★★★★</div><span class='topic'>Claustrophobia & Fear of Flying</span><p>I got this opportunity to get my therapy done from Ms. Rakhi Tarafder from HMI Institute. I have been suffering from claustrophobia for the last 3 years, and my life was pretty miserable because of that. I couldn't travel on a flight like the normal people do.</p><p>But thanks to her vigorous efforts and the amount of hard work she put into treating me, I am now confident enough to take my flight. I will forever be grateful to her! For me, getting out of my claustrophobia and flight fear was impossible. She gave me hope and confidence.</p><p>Thank you so much for helping me out when I most needed it.</p><figcaption><b>AaSri</b><br><small>Three years of claustrophobia</small></figcaption></figure><figure class='rv'><div class='stars'>★★★★★</div><span class='topic'>Anxiety & Depression</span><p>My experience with Rakhi has been nothing short of a blessing. Since our introduction, I immediately felt comfortable and safe speaking with her. She explained the entire process of hypnotherapy and curated our sessions so that each was building on the previous one.</p><p>I have struggled with anxiety and depression for most of my life and the past three years I was taking medication to help. We made it one of my goals to get me to a state where I didn't need medication anymore. At a certain point, I felt confident enough to wean off of my medication, one of the greatest benefits I've experienced so far. With each session with Rakhi I can feel my mind becoming stronger and more capable of coping with the stressors in my life.</p><p>One of my favorite parts of working with Rakhi is I never feel alone during the process. She is very available to me and checks in on me even outside of our sessions, something I've never experienced before with a therapist but I find truly invaluable. I can't recommend Rakhi's expertise and care enough, she really takes the time to get to know you to find the best path forward and she shows you she is genuinely invested in your success and well being!</p><figcaption><b>ED</b><br><small>Ongoing client</small></figcaption></figure><figure class='rv'><div class='stars'>★★★★★</div><span class='topic'>Stress & Emotional Control</span><p>I'm a deeply passionate individual, both in my professional and personal life, and I began exploring hypnotherapy as a way to better manage my emotions in stressful situations. Since starting, I've experienced a significant shift in my mindset, feeling as though a mental barrier has been unlocked.</p><p>I now possess the tools to approach stress with a more intellectual perspective in the moment. This has a profound impact, not only enhancing my performance in the workplace, but also improving my personal life. Additionally, I've begun using hypnotherapy to confront and address my fears. Rakhi, my hypnotherapist, has been instrumental in guiding me towards unlocking my true potential.</p><figcaption><b>AnnM</b><br><small>Professional client</small></figcaption></figure><figure class='rv'><div class='stars'>★★★★★</div><span class='topic'>Releasing a Burden</span><p>Rakhi was my junior in school days. I remember her smiling face and cheerful voice. After twenty years, I got in touch with Rakhi through Facebook and was intrigued by her hypnotherapy posts. Rakhi was very passionate while explaining all my queries and how hypnotherapy works.</p><p>The sessions were so powerful and impactful that they changed my life. My soul was able to get rid of a burden which was draining me. Rakhi's guiding voice still remains with me and I can still feel the ultimate peace within me.</p><p>I am so thankful for her expertise that she so selflessly shared with me. I wish Rakhi a successful stint as a hypnotherapist, serving our community with her kind heart and the training provided by the Hypnosis Motivation Institute, which I learnt later is America's first accredited college in hypnotherapy.</p><figcaption><b>MeTyag</b><br><small>Reconnected after 20 years</small></figcaption></figure></div></div></section>
+<section id="faq"><div class="wrap" style="max-width:820px"><div class="center"><span class="eyebrow">Information</span><h2>Frequently asked questions</h2></div><div style="margin-top:34px"><details><summary>Can I be hypnotized?</summary><p>Most people can be hypnotized to some degree. We all slip into naturally focused states every day, such as when absorbed in a book or drifting off to sleep. Depth varies, and it is not what determines results.</p></details><details><summary>What does hypnosis feel like?</summary><p>Usually deeply relaxed, calm and focused. You stay aware, hear what is said, and can open your eyes and end the session at any time.</p></details><details><summary>Will I lose control or tell secrets?</summary><p>No. You stay in control and can accept or reject any suggestion. Nobody can make you say or do something against your will.</p></details><details><summary>Can I get stuck in hypnosis?</summary><p>No. Every trance ends, either guided by me or naturally on its own.</p></details><details><summary>How does reprogramming the subconscious work?</summary><p>In hypnosis, focused relaxation makes the mind more receptive. We identify the beliefs and automatic patterns that steer your choices, then introduce new, chosen suggestions and reinforce them with repetition and audio support.</p></details><details><summary>What happens in a session?</summary><p>We begin by talking through your goal. I then guide you into relaxation with breathing and visualization, work with your subconscious on the change you chose, and gently bring you back to the present.</p></details><details><summary>How many sessions will I need?</summary><p>It depends on you and your goal. Some people notice change within a few sessions. We will agree on a plan during your free discovery call.</p></details><details><summary>Do you offer online sessions?</summary><p>Yes. Sessions by video work well for most goals. You will need a quiet room, a stable connection and about an hour without interruptions.</p></details><details><summary>Is hypnosis safe? Do I need a referral?</summary><p>Hypnosis is generally considered safe. Please share any medical or mental health conditions beforehand. Some goals require a referral from a physician or licensed mental-health professional, and I will explain this on your call.</p></details><details><summary>Is it a replacement for medical care?</summary><p>No. Hypnotherapy is complementary and never a substitute for medical or psychological treatment. Never change or stop medication without your doctor's guidance.</p></details></div></div></section>
+<section id="store" class="tint"><div class="wrap"><div class="center"><span class="eyebrow">The store</span><h2>Keep your focus in view</h2><p class="lead">Subconscious Lab keepsakes and tools. Link each button to your WooCommerce or shop pages.</p></div><div class="cards"><div class='card prod'><div class='ph'>[Product photo]</div><h3>Focus Journal</h3><p>Daily intention and reflection pages.</p><b>[Price]</b><br><br><a class='btn line' href='#contact'>Coming soon</a></div><div class='card prod'><div class='ph'>[Product photo]</div><h3>Mindset Tee</h3><p>Soft cotton tee with the emblem.</p><b>[Price]</b><br><br><a class='btn line' href='#contact'>Coming soon</a></div><div class='card prod'><div class='ph'>[Product photo]</div><h3>Ceramic Mug</h3><p>A daily reminder: what you focus on grows.</p><b>[Price]</b><br><br><a class='btn line' href='#contact'>Coming soon</a></div><div class='card prod'><div class='ph'>[Product photo]</div><h3>Canvas Tote</h3><p>Everyday tote with the logo.</p><b>[Price]</b><br><br><a class='btn line' href='#contact'>Coming soon</a></div><div class='card prod'><div class='ph'>[Product photo]</div><h3>Guided Audio Pack</h3><p>Relaxation and focus downloads.</p><b>[Price]</b><br><br><a class='btn line' href='#contact'>Coming soon</a></div></div></div></section>
+<section id="contact" class="dark center"><div class="wrap"><span class="eyebrow">Begin</span><h2>Book your free discovery call</h2><p class="lead">Tell Rakhi where you want to go.</p>
 
-  <!-- NAVIGATION -->
-  <nav>
-    <div class="nav-logo">Rakhi Tarafder · Hypnotherapy</div>
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#what">What is Hypnotherapy</a></li>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#reviews">Reviews</a></li>
-      <li><a href="#book" class="nav-cta">Book a session</a></li>
-    </ul>
-  </nav>
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="eyebrow">Certified Clinical Hypnotherapist</div>
-    <h1>Your mind is ready to<br><em>heal, rest, and rise.</em></h1>
-    <p>Safe, evidence-based hypnotherapy for sleep, confidence, and phobias. Work with a certified HMI hypnotherapist from the comfort of your own space.</p>
-    <a href="#book" class="btn-primary">Book a session →</a>
-  </section>
-
-  <!-- ABOUT -->
-  <section class="section" id="about">
-    <div class="about-grid">
-      <div>
-        <div class="avatar-circle" aria-hidden="true">
-          <!-- Replace this with your photo: <img src="your-photo.jpg" style="width:100%; height:100%; object-fit:cover; border-radius:50%;" alt="Rakhi Tarafder"> -->
-          <i class="ti ti-user"></i>
-        </div>
-        <div class="section-label">About</div>
-        <h2>Hi, I'm Rakhi</h2>
-        <p>My journey to hypnotherapy was not a straight line — it was a path shaped by my own search for deeper healing, understanding, and transformation. Like many of my clients, I reached a point in my life where I knew something had to change, not just on the surface, but at the root.</p>
-        <p>That search led me to hypnotherapy, and it changed everything. I knew then that this was what I was meant to do.</p>
-        <p>I trained and became certified at the Hypnosis Motivation Institute (HMI) — the first nationally accredited college of hypnotherapy in the United States. My training gave me the clinical tools to understand the subconscious mind deeply, and to guide others through real, lasting change.</p>
-        <p>My mission is simple: to help you access the most powerful resource you already have — your own mind — so you can sleep deeply, step into your confidence, and live free from fear.</p>
-      </div>
-      <div>
-        <div class="cred-pill">
-          <i class="ti ti-certificate" style="font-size:13px;"></i>
-          HMI Certified · First Accredited Hypnotherapy College in the USA
-        </div>
-        <div class="quote-box">
-          <p>"Hypnotherapy is not about someone controlling your mind. It is about helping you take full control of it — perhaps for the first time."</p>
-          <p class="attribution">— Rakhi Tarafder, CHt</p>
-        </div>
-        <div class="specialty-list">
-          <p>I specialise in:</p>
-          <div class="specialty-item"><i class="ti ti-moon"></i> Sleep issues &amp; insomnia</div>
-          <div class="specialty-item"><i class="ti ti-star"></i> Confidence &amp; self-esteem</div>
-          <div class="specialty-item"><i class="ti ti-shield"></i> Phobias &amp; fears</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- WHAT IS HYPNOTHERAPY -->
-  <section class="section" id="what" style="background: #fff; max-width: 100%; padding-left: 0; padding-right: 0;">
-    <div style="max-width: 1000px; margin: 0 auto; padding: 0 3rem;">
-      <div class="section-label">Understanding Hypnotherapy</div>
-      <h2>What is hypnotherapy — and what it is not</h2>
-      <p>Hypnotherapy is a therapeutic technique that uses guided relaxation and focused attention to reach the subconscious mind — the part of you that holds your deepest beliefs, habits, and emotional responses. In this calm, receptive state, real change becomes possible.</p>
-      <p>It is used by certified clinicians to help people overcome fears, sleep better, build confidence, and break cycles that conscious effort alone cannot shift.</p>
-
-      <div class="myth-grid">
-        <div class="myth-card">
-          <div class="myth-label myth"><i class="ti ti-x" style="font-size:11px;"></i> Myth</div>
-          <p>"Hypnotherapy means losing control of your mind."</p>
-        </div>
-        <div class="myth-card">
-          <div class="myth-label fact"><i class="ti ti-check" style="font-size:11px;"></i> Fact</div>
-          <p>You are always aware and in full control. Hypnotherapy helps you access more of your own mind, not less.</p>
-        </div>
-        <div class="myth-card">
-          <div class="myth-label myth"><i class="ti ti-x" style="font-size:11px;"></i> Myth</div>
-          <p>"The hypnotherapist can make me do anything."</p>
-        </div>
-        <div class="myth-card">
-          <div class="myth-label fact"><i class="ti ti-check" style="font-size:11px;"></i> Fact</div>
-          <p>You cannot be made to do anything against your values. You remain the author of every choice.</p>
-        </div>
-        <div class="myth-card">
-          <div class="myth-label myth"><i class="ti ti-x" style="font-size:11px;"></i> Myth</div>
-          <p>"Only weak-minded people can be hypnotised."</p>
-        </div>
-        <div class="myth-card">
-          <div class="myth-label fact"><i class="ti ti-check" style="font-size:11px;"></i> Fact</div>
-          <p>People who are focused, imaginative, and open tend to respond especially well to hypnotherapy.</p>
-        </div>
-        <div class="myth-card">
-          <div class="myth-label myth"><i class="ti ti-x" style="font-size:11px;"></i> Myth</div>
-          <p>"It's the same as sleep — I won't remember anything."</p>
-        </div>
-        <div class="myth-card">
-          <div class="myth-label fact"><i class="ti ti-check" style="font-size:11px;"></i> Fact</div>
-          <p>Hypnosis is a state of deep focus, not unconsciousness. Most clients remember their sessions clearly.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SERVICES -->
-  <section class="section" id="services">
-    <div class="section-label">Services</div>
-    <h2>What we'll work on together</h2>
-    <p>Each session is tailored to you. We begin by understanding your unique history, patterns, and goals — then use clinical hypnotherapy to create meaningful, lasting shifts from the inside out.</p>
-
-    <div class="services-grid">
-      <div class="service-card">
-        <i class="ti ti-moon service-icon"></i>
-        <h3>Sleep &amp; Insomnia</h3>
-        <p>Chronic poor sleep is rarely just about sleep — it is often tied to anxiety, overthinking, or unresolved stress. We use hypnotherapy to quiet the subconscious noise that keeps you awake and rebuild your relationship with deep, natural rest.</p>
-      </div>
-      <div class="service-card">
-        <i class="ti ti-star service-icon"></i>
-        <h3>Confidence &amp; Self-Esteem</h3>
-        <p>Low confidence is often rooted in old stories the subconscious mind has been telling for years. Together, we rewrite those stories — helping you show up in your life, relationships, and work with genuine self-belief.</p>
-      </div>
-      <div class="service-card">
-        <i class="ti ti-shield service-icon"></i>
-        <h3>Phobias &amp; Fears</h3>
-        <p>Phobias are learned responses that the subconscious mind has locked in — often from a single moment. Hypnotherapy helps you safely revisit and release the root of the fear, so it no longer controls your behaviour.</p>
-      </div>
-    </div>
-
-    <div class="prepaid-note">
-      <p><strong>All sessions are prepaid</strong> and conducted online, so you can access support from the comfort and privacy of your own home. Book below to secure your time.</p>
-    </div>
-  </section>
-
-  <!-- REVIEWS -->
-  <section class="section" id="reviews">
-    <div class="section-label">Client Reviews</div>
-    <h2>What clients say</h2>
-    <p>Real words from people who've done the work.</p>
-
-    <div class="reviews-grid">
-      <div class="review-card">
-        <div class="stars">★★★★★</div>
-        <blockquote>"I had struggled with insomnia for years and tried everything. After just three sessions with Rakhi, I was sleeping through the night. I honestly did not believe it would work — I am so glad I tried."</blockquote>
-        <div class="reviewer-name">— Priya M.</div>
-      </div>
-      <div class="review-card">
-        <div class="stars">★★★★★</div>
-        <blockquote>"My fear of flying had kept me from visiting family for almost a decade. Rakhi helped me understand where it came from, and I flew last month for the first time in years. Life-changing."</blockquote>
-        <div class="reviewer-name">— James T.</div>
-      </div>
-      <div class="review-card">
-        <div class="stars">★★★★★</div>
-        <blockquote>"I went in sceptical. I came out feeling like I finally believed in myself for the first time. Rakhi has a calm, safe energy that makes the whole process feel natural and easy."</blockquote>
-        <div class="reviewer-name">— Anika R.</div>
-      </div>
-      <div class="review-card">
-        <div class="stars">★★★★★</div>
-        <blockquote>"I used to freeze before every presentation at work. After working with Rakhi, I gave the best talk of my career. My team noticed the difference immediately."</blockquote>
-        <div class="reviewer-name">— Daniel K.</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- BOOK -->
-  <section class="section" id="book">
-    <div class="section-label">Book a Session</div>
-    <h2>Ready to begin?</h2>
-    <p>Sessions are prepaid and held online. Choose a time that works for you and complete payment to confirm your booking.</p>
-
-    <div class="booking-box">
-      <h3>Book &amp; pay in one step</h3>
-      <p>Select a time from the calendar, then complete your prepayment securely via Stripe.</p>
-      <div class="booking-buttons">
-        <!-- REPLACE href="#" with your real calendar link -->
-        <a href="#" class="btn-white">
-          <i class="ti ti-calendar" style="font-size:16px;"></i>
-          View available times
-        </a>
-        <!-- REPLACE href="#" with your real Stripe payment link -->
-        <a href="#" class="btn-ghost">
-          <i class="ti ti-credit-card" style="font-size:16px;"></i>
-          Pay for a session
-        </a>
-      </div>
-    </div>
-
-    <div class="intake-box">
-      <h3>New client intake form</h3>
-      <p>Please complete this brief form before your first session so I can prepare for you properly.</p>
-      <!-- REPLACE action="#" with your form submission endpoint, or connect to Netlify/Formspree -->
-      <form action="#" method="POST">
-        <div class="form-grid">
-          <div class="field">
-            <label for="name">Full name</label>
-            <input type="text" id="name" name="name" placeholder="Your name" required />
-          </div>
-          <div class="field">
-            <label for="email">Email address</label>
-            <input type="email" id="email" name="email" placeholder="you@email.com" required />
-          </div>
-          <div class="field">
-            <label for="phone">Phone number</label>
-            <input type="tel" id="phone" name="phone" placeholder="+1 000 000 0000" />
-          </div>
-          <div class="field">
-            <label for="topic">What brings you here?</label>
-            <select id="topic" name="topic">
-              <option>Sleep issues &amp; insomnia</option>
-              <option>Confidence &amp; self-esteem</option>
-              <option>Phobias &amp; fears</option>
-              <option>Something else</option>
-            </select>
-          </div>
-          <div class="field field-full">
-            <label for="message">Tell me a little more about what you're hoping to work on</label>
-            <textarea id="message" name="message" placeholder="Share as much or as little as you'd like..."></textarea>
-          </div>
-        </div>
-        <button type="submit" class="submit-btn">Submit intake form</button>
-      </form>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <p>© 2026 Rakhi Tarafder · Certified Clinical Hypnotherapist · HMI Accredited · All rights reserved.</p>
-  </footer>
-
-</body>
-</html>
+<form class="sl" onsubmit="alert(\'Preview only: form works after WordPress upload\');return false;"><input name="name" placeholder="Your name" required><input type="email" name="email" placeholder="Email" required><input name="phone" placeholder="Phone (optional)"><textarea name="message" rows="4" placeholder="What would you like to change?"></textarea>
+<button class="btn" type="submit">Send message</button></form></div></section>
+</main><footer class="site"><div class="wrap"><div class="cols"><div><div class="brand" style="color:#fff"><svg viewBox="0 0 100 100" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M12 72c12-8 24-8 38 0s26 8 38 0" stroke="#8fae9f" stroke-width="3" opacity=".55"/><path d="M12 84c12-8 24-8 38 0s26 8 38 0" stroke="#8fae9f" stroke-width="3" opacity=".3"/><path d="M50 66c0-14-18-16-18-30s14-16 18-26" stroke="#ffffff" stroke-width="4.5"/><circle cx="50" cy="12" r="5.5" fill="#c9942e"/></svg>Subconscious Lab</div><p>Design life by empowering subconscious. Hypnosis to reprogram your subconscious mind, online and [in person].</p></div>
+<div><b style="color:#fff">Explore</b><br><a href="#about">About Rakhi</a><br><a href="#services">Services</a><br><a href="#stories">Stories</a><br><a href="#faq">FAQ</a><br><a href="#store">Store</a></div>
+<div><b style="color:#fff">Contact</b><br>[email@yourdomain.com]<br>[City, State]<br>[Hours]</div></div>
+<small>Hypnotherapy is a complementary, non-medical service for personal development. It is not psychotherapy, does not diagnose or treat medical or psychological conditions, and is not a substitute for licensed medical or mental-health care. Testimonials reflect individual experiences; results vary. &copy; 2026 Subconscious Lab.</small></div></footer>
+</body></html>
